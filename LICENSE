@@ -1,0 +1,304 @@
+==============================================================================
+AEGIS BROWSER (ACSTCLab) — POLYFORM STRICT LICENSE 1.0.0 & TECHNOLOGY REGISTRY
+LICENÇA POLYFORM STRICT 1.0.0, PROTEÇÃO CONTRA CÓPIA/PLÁGIO E REGISTRO OFICIAL
+==============================================================================
+
+SPDX-License-Identifier: PolyForm-Strict-1.0.0
+Official License URL: https://polyformproject.org/licenses/strict/1.0.0
+
+Project Name / Registered Title:
+  "Aegis" / "Aegis Browser" / "ACSTCLab Browser (Aegis)" — Version 1.0.0.0
+
+Licensor & Original Creator (Licenciante e Titular Original):
+  Copyright (c) 2026 ACSTCLab. Todos os direitos reservados (All rights reserved).
+
+==============================================================================
+1. POLYFORM STRICT LICENSE 1.0.0 (OFFICIAL ENGLISH TEXT)
+==============================================================================
+
+https://polyformproject.org/licenses/strict/1.0.0
+
+### Acceptance
+In order to get any license under these terms, you must agree to them as both
+strict obligations and conditions to all your licenses.
+
+### Copyright License
+The licensor grants you a copyright license for the software to do everything
+you might do with the software that would otherwise infringe the licensor's
+copyright in it for any Permitted Purpose. However, you may only distribute the
+software or make changes to it as expressly permitted by these terms.
+
+### Permitted Purpose
+A Permitted Purpose is:
+1. using the software for your own internal or personal noncommercial purposes; or
+2. developing changes or additions to the software to share with the licensor.
+
+### Distribution of Changes to the Licensor
+You may distribute changes you make to the software only to the licensor
+(ACSTCLab). When you do, you grant the licensor a license for those changes on
+the terms of the MIT License (https://spdx.org/licenses/MIT.html), without any
+additional requirements or restrictions.
+
+### No Redistribution to Third Parties
+Except for sharing changes directly with the licensor (ACSTCLab) as permitted
+above, YOU MAY NOT DISTRIBUTE THE SOFTWARE OR ANY CHANGES/FORKS/CLONES OF THE
+SOFTWARE TO ANY THIRD PARTY.
+
+### Notices
+You must ensure that anyone who gets a copy of any part of the software from
+you also gets a copy of these terms and the copyright and licensor notice above.
+
+### Noncommercial Uses Only
+Any use of the software in a commercial organization, for commercial gain, or to
+provide commercial services is strictly prohibited under these terms without a
+separate written commercial license from the licensor (ACSTCLab).
+
+### Patent Defense
+If you make any written claim that the software infringes or contributes to
+infringement of any patent, all your licenses for the software granted under
+these terms end immediately. If your company makes such a claim, your patent
+license ends immediately for work on behalf of your company.
+
+### Violations
+The first time you are notified in writing that you have violated any of these
+terms, or done anything with the software not covered by your licenses, your
+licenses can nonetheless continue if you come into full compliance with these
+terms, and take practical steps to correct past violations, within 32 days of
+receiving notice. Otherwise, all your licenses end immediately.
+
+### No Other Rights (Trademark & Brand Reservation)
+These terms do not allow you to sublicense or transfer any of your licenses to
+anyone else, or prevent the licensor from granting licenses to anyone else.
+These terms do not imply any other licenses. Specifically, no license or right
+is granted to use the registered project name "Aegis", "Aegis Browser",
+"ACSTCLab", or the Aegis Shield emblem.
+
+###Excuse
+If anyone notifies you in writing that you have not complied with Notices, you
+can keep your licenses by taking all practical steps to comply within 30 days
+after the notice. If you do not do so, your licenses end immediately.
+
+### No Liability
+***As far as the law allows, the software comes as is, without any warranty or
+condition, and the licensor will not be liable to you for any damages arising
+out of these terms or the use or nature of the software, under any kind of
+legal claim.***
+
+==============================================================================
+2. TERMOS DA LICENÇA POLYFORM STRICT 1.0.0 E PROTEÇÃO CONTRA CÓPIA E PLÁGIO
+   (PORTUGUÊS — TRADUÇÃO E BLINDAGEM JURÍDICA)
+==============================================================================
+
+2.1. O que a Licença PolyForm Strict 1.0.0 Permite (Finalidades Permitidas):
+A ACSTCLab (Licenciante) concede permissão limitada sob a licença **PolyForm
+Strict 1.0.0** única e exclusivamente para:
+  a) Uso pessoal, estudo técnico, auditoria de segurança e execução não
+     comercial do software "Aegis Browser" pelo próprio usuário; ou
+  b) Desenvolvimento de melhorias ou correções com a finalidade exclusiva de
+     enviá-las diretamente de volta ao criador original (ACSTCLab).
+
+2.2. O que é Expressamente PROIBIDO pela PolyForm Strict 1.0.0:
+Nos termos estritos da licença **PolyForm Strict 1.0.0**, É TERMINANTEMENTE
+PROIBIDO a qualquer pessoa física, empresa ou entidade:
+  1. **Proibição de Redistribuição e Cópia:** Você NÃO PODE redistribuir cópias
+     do programa "Aegis" (nem do código-fonte, nem do executável compilado) a
+     terceiros;
+  2. **Proibição de Forks Públicos, Clones e Derivados:** Você NÃO PODE criar
+     versões modificadas, forks redistribuíveis, clones ou obras derivadas para
+     distribuir a terceiros (qualquer alteração só pode ser compartilhada
+     diretamente com a própria ACSTCLab);
+  3. **Proibição de Plágio, Rebranding e Apropriação de Autoria:** Você NÃO PODE
+     copiar, plagiar, trocar o nome/marca/ícone (*rebranding*) ou utilizar
+     qualquer uma das tecnologias, módulos, algoritmos, rotas `acstc://` ou
+     interfaces criadas pela ACSTCLab alegando ou insinuando autoria própria;
+  4. **Proibição de Uso Comercial:** Você NÃO PODE vender, alugar, sublicenciar
+     ou utilizar o Software ou suas tecnologias registradas para fins
+     comerciais ou empresariais sem licença comercial expressa e por escrito da
+     ACSTCLab;
+  5. **Proibição de Remoção de Avisos:** Você NÃO PODE remover, ocultar,
+     ofuscar ou alterar qualquer aviso de Copyright, registro do nome "Aegis" /
+     "ACSTCLab" ou este arquivo LICENSE.
+
+2.3. Amparo Legal e Prova de Anterioridade:
+Todas as tecnologias, códigos, textos, ícones e arquiteturas deste programa são
+protegidos pela legislação brasileira — Lei Federal nº 9.609/1998 (Lei do
+Software), Lei Federal nº 9.610/1998 (Lei de Direitos Autorais) e Lei Federal
+nº 9.279/1996 (Lei da Propriedade Industrial) — bem como pela Convenção de
+Berna e pelo Tratado de Direitos Autorais da OMPI (WIPO Copyright Treaty) em
+âmbito internacional. O histórico de commits e hashes criptográficos deste
+repositório constitui prova técnica e jurídica de anterioridade e autoria
+exclusiva da ACSTCLab.
+
+==============================================================================
+3. REGISTRO INTEGRAL DAS TECNOLOGIAS ORIGINAIS CRIADAS NO PROGRAMA "AEGIS"
+   (REGISTERED ORIGINAL TECHNOLOGIES & ARCHITECTURES BY ACSTCLab)
+==============================================================================
+
+Ficam formalmente registradas sob a proteção da **PolyForm Strict 1.0.0** como
+criações intelectuais e tecnológicas originais e exclusivas da ACSTCLab no
+navegador "Aegis Browser" (373 ficheiros C++20, 92.934 linhas de código, 25
+módulos, 178 rotas internas `acstc://`, 16 contentores de isolamento por aba e
+91 chaves de configuração) todas as tecnologias e subsistemas abaixo:
+
+3.1. Escudo de Segurança Multicamadas e Anti-Intrusão (Aegis / ACSTC Shield):
+  - Escudo de Navegação com Veredito por URL (`VirtualWall`, `PolicyEngine`,
+    `NavigationSanitizer`, `SecurePath`, `ServerBlockLogger`): Inspeção em tempo
+    real onde cada navegação recebe veredito explícito (`ALLOW` ou `NEGADO`)
+    com identificação da camada decisora em log dedicado.
+  - Defesa Ativa, Anti-Phishing e Guarda de Links (`AdBypassIntel`,
+    `VirtualWall` / `Phish Wall`, `QuarantineScanner`): Bloqueio de anúncios,
+    trackers, scripts publicitários, links maliciosos e padrões de phishing.
+  - Proteção Bancária e Escudo Documental (`BankingProtectionGuard`,
+    `DocumentPrivacyShield`, `IdentityCloak`, `IdentityMask`): Blindagem de
+    rede bancária, isolamento de cookies entre origens e proteção de documentos.
+  - Orquestração de Defesa e Agente Guardião (`OnionDefense`,
+    `DefenseOrchestrator`, `DefenseActivity`, `OnionCipherRing`,
+    `GuardianAgent`, `SecurityMonitor`, `ThreatMirage`): Monitoramento contínuo
+    de ameaças, anel de cifra em memória e lockdown preventivo.
+  - Portão de Comando e Santuário de Dados (`SanctuaryGate`,
+    `AcstcCommandGate`, `RealDataSanctuary`): Proteção criptográfica das 178
+    rotas internas `acstc://` contra acesso ou exfiltração externa.
+  - Log de Diagnóstico com Redação Automática (`DefenseLogger`,
+    `FunctionTracer`, `ShutdownTracer`, `ProgramDiagnostics`,
+    `SecurityReport`): Redação e ocultação automática de palavras-passe,
+    códigos e tokens no exato ponto de escrita do log.
+
+3.2. Privacidade, Nó de Saída Local, DNS-over-HTTPS e Personas por Aba:
+  - Nó de Saída Próprio (`EgressProxy`, `GhostTunnel`, `TorProcessManager`,
+    `TunnelManager`, `IpCamouflage`, `PrivacyNetwork`, `NetworkHold`,
+    `NetworkStealth`, `NetworkStealthWebView`): Proxy SOCKS5 efêmero local +
+    resolvedor DNS-over-HTTPS (DoH) nativo, com lista de negação aplicada
+    diretamente no `CONNECT`, regra `MAP * ~NOTFOUND` para resoluções fora do
+    nó e contagem auditável de pacotes negados e reencaminhados.
+  - Personas Coerentes por Aba com Sandbox Intacto (`PersonaSeed`,
+    `StealthSession`, `DataMirage`, `AntiBotMirage`, `HardwareProfile`,
+    `MediaSiteCompatibility`): Emulação coerente por aba (*Safari/macOS*,
+    *Chrome/Windows*, *Edge/Windows*, *Android Mobile* e *Aegis/1.0*) alinhando
+    User-Agent, idioma, plugins, `navigator`, WebGL, bateria,
+    `enumerateDevices` e definidores nativos do motor real sem desativar o
+    sandbox.
+
+3.3. Modos de Isolamento Efêmero, Sandboxing e Limpeza Forense:
+  - Ghost Mode, Fortress Window e Login Isolado (`IsolatedLogin`,
+    `WindowIsolation`, `RamEmulationSession`, `FortressWiper`, `SecureWipe`,
+    `BrowsingSessionCleanup`, `BrowsingPrivacy`): 16 contentores de isolamento
+    por aba, navegação privada sem rastros locais, janela isolada de alto nível
+    e limpeza forense de sessão com salvaguarda de identidade.
+  - Mitigações de Processo e Barreiras de Sandbox (`ProcessBarrier`,
+    `AppContainerBarrier`, `WindowsSandbox`, `ProcessMitigations`,
+    `SandboxEnforcer`, `WebViewHardening`, `SandboxTestEngine`,
+    `UpdateVerifier`): Confinamento via Job Objects, mitigação de exploits e
+    verificação criptográfica de atualizações.
+
+3.4. Correio Integrado Nativo (Aegis Mail Hub):
+  - Pilha Nativa IMAP / POP3 / SMTP sobre Schannel (`MailHub`, `ImapClient`,
+    `Pop3Client`, `SmtpClient`, `TlsSocket`, `MailMime`, `MailFlagStore`,
+    `MailClientPage`): IMAP na porta 993 forçada, POP3, SMTP na porta 587 com
+    `STARTTLS` obrigatório antes de autenticar e TLS 1.2/1.3 estrito via
+    Schannel (sem qualquer opção de ignorar certificados no código), com envio
+    do comando `ID` (RFC 2971) somente após autenticação.
+  - Autenticação OAuth 2.0 + PKCE em Aba Real (`MailOAuth`): Fluxo OAuth 2.0
+    com PKCE executado dentro de uma aba real do próprio navegador, suportando
+    MFA, cartão inteligente (Smart Card) e Acesso Condicional, com palavras-passe
+    cifradas via DPAPI e perfil com suporte a EFS.
+
+3.5. Agenda, Diário, Estúdio de Design (121 Layouts) e 7 Painéis Laterais:
+  - Estúdio de Design e Diário (`DiaryStore`, `DiaryStudioPage`,
+    `diary-studio.js`, `diary-studio-data.js`, `diary-design-templates.js`,
+    `diary-hub.js`, `ExportFilters`): Estúdio gráfico com 121 layouts prontos,
+    camadas, marcas, fundos, upload de imagem e áudio, desenho livre, histórico
+    de ações, múltiplas páginas, escolha de resolução e exportação para `PNG`,
+    `.json` / `.acstc`, impressão e caminho vetorial interoperável em `SVG`.
+  - Agenda, Notas, Player, Pulse e Relógio (`CalendarStore`, `AlarmStore`,
+    `NotesStore`, `LocalMusicPlayer`, `FeedStore`, `SideDockPages`): 7 painéis
+    laterais integrados (*Aegis Agenda*, *Aegis Mail*, *Aegis Mensagens*,
+    *Aegis Notes*, *Aegis Player*, *Aegis Pulse*, *Aegis Relógio*) operando
+    tanto em modo gaveta quanto em modo aba.
+
+3.6. Motor Nativo Aegis Engine, Criptografia, Sync Zero-Trust e Interface:
+  - Aegis Native Engine & Modo Leve (`AegisCore`, `MemoryArena`, `AegisWindow`,
+    `AegisNetwork`, `AegisJS`, `AegisCSS`, `AegisImage`, `AegisRender`,
+    `NativeRenderHost`, `AegisShield`, `StyleEngine`, `EngineBridge`,
+    `EngineStatus`): Motor C++20 próprio e Modo Leve de ultra-baixo consumo de
+    memória (~34,3 MiB de RAM).
+  - Cofre Rotativo, Sync P2P e Web3/Web4 (`RotatingKeyVault`,
+    `VaultMasterCrypto`, `WireCipher`, `PrivacySeal`, `CryptoManager`,
+    `PasswordVault`, `IdentityModule`, `SyncEnvelope`, `P2pSyncService`,
+    `P2pHub`, `IpfsPinningClient`, `CloudSyncService`, `ProfileExporter`,
+    `Web3Wallet`, `Web3Bridge`, `WalletConnectBridge`, `Web4Bridge`,
+    `ExtensionHost`, `ExtensionPermissionGate`): Cofre DPAPI + Argon2id +
+    Ed25519, sincronização P2P zero-trust, carteira Web3 e motor de extensões.
+  - Casca Win32/GDI Multi-Painel (`Win32Browser`, `WebViewHost`,
+    `SharedWebViewEnvironment`, `InternalTheme`, `PanelPages`, `StartPage`,
+    `TabMediaScript`, `PageCapture`, `PageInspectScript`, `VaultCaptureScript`,
+    `QuickReachConfig`, `CommandChainConfig`, `WorkspaceManager`,
+    `PerformanceProfile`, `GraphicsQualityOrchestrator`): Interface nativa com
+    *Mosaic 2x2*, *Split View*, *Tab Stacking*, *Spaces* (`*.ws`), *Float Video*
+    e *Command Flow*.
+
+==============================================================================
+4. REGISTRO DO NOME "AEGIS" E ABRANGÊNCIA DE SISTEMAS OPERACIONAIS
+   (NAME REGISTRATION & MULTI-PLATFORM OPERATING SYSTEM SCOPE)
+==============================================================================
+
+4.1. Registro do Nome e Identidade Visual:
+O nome "Aegis" (incluindo "Aegis Browser", "ACSTCLab Aegis" e
+"ACSTCLab Browser (Aegis)"), bem como seu ícone oficial (escudo esmeralda com o
+monograma "A"), ficam formalmente registrados sob titularidade exclusiva da
+ACSTCLab.
+
+4.2. Sistemas Operacionais Abrangidos (Current & Future Target OS Scope):
+Esta licença **PolyForm Strict 1.0.0**, a proteção contra cópia/plágio e o
+registro do projeto "Aegis" e de todas as suas tecnologias listadas na Seção 3
+abrangem integralmente todos os sistemas operacionais atuais e futuros para os
+quais o ecossistema Aegis é ou será disponibilizado:
+
+  a) Microsoft Windows (Disponível em Produção / Current Release):
+     - Windows 10 (build 19041+), Windows 11 (24H2 / build 26100+) e edições
+       futuras (arquiteturas x64, x86 e ARM64), em executável standalone,
+       instalador local e pacote MSIX / Microsoft Store.
+
+  b) GNU/Linux (Expansão Planejada / Future Native Release):
+     - Todas as distribuições Linux (Debian, Ubuntu, Fedora, Red Hat / RHEL,
+       Arch Linux, openSUSE, Linux Mint, Manjaro, Alpine e derivadas) nas
+       arquiteturas x86_64, ARM64 (aarch64) e RISC-V, nos formatos AppImage,
+       Flatpak, Snap, .deb e .rpm.
+
+  c) Apple macOS (Expansão Futura):
+     - Sistemas macOS em arquiteturas Apple Silicon (ARM64) e Intel (x86_64).
+
+  d) Dispositivos Móveis — Android e Apple iOS / iPadOS (Expansão Futura):
+     - Sistemas Android (ARM64/x86_64) e Apple iOS / iPadOS.
+
+  e) Sistemas BSD e Unix-like (Expansão Futura):
+     - FreeBSD, OpenBSD, NetBSD e demais plataformas compatíveis com POSIX.
+
+4.3. Aviso sobre Marcas e Sistemas Proprietários de Terceiros:
+Os sistemas operacionais, plataformas e tecnologias de terceiros mencionados
+neste documento (incluindo Microsoft Windows, Microsoft Edge WebView2, Apple
+macOS, iOS, iPadOS, Google Android, Linux e BSD) são propriedade exclusiva e
+marcas registradas de seus respectivos donos/proprietários, sendo citados única
+e exclusivamente para declarar a compatibilidade técnica e o escopo de
+disponibilidade do navegador "Aegis Browser".
+
+==============================================================================
+5. COMPONENTES DE TERCEIROS (THIRD-PARTY OPEN SOURCE NOTICES)
+==============================================================================
+
+Este projeto utiliza bibliotecas auxiliares de criptografia em `third_party/` e
+`src/crypto/`, cujas licenças originais são integralmente preservadas e
+respeitadas:
+
+- Argon2 (`third_party/argon2`):
+  Dual-licensed under the Creative Commons CC0 1.0 Universal License (Public
+  Domain) and the Apache License 2.0.
+  Copyright (c) 2015 Daniel Dinu, Dmitry Khovratovich, Jean-Philippe Aumasson,
+  and Samuel Neves.
+
+- Ed25519 (`third_party/ed25519`):
+  Zlib / Permissive Public Domain-like license (orlp/ed25519 based on Floodberry
+  and SUPERCOP ref10).
+
+- micro-ecc (`src/crypto/uECC.c`, `src/crypto/uECC.h`):
+  Licensed under the 2-Clause BSD License.
+  Copyright (c) 2014, Kenneth MacKay.
