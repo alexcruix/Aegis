@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="src/resources/aegis.svg" alt="Aegis Browser Logo" width="110" height="110" />
+<img src="src/aegis.png" alt="Aegis Browser Logo" width="110" height="110" />
 
 # AEGIS BROWSER
 
